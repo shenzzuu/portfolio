@@ -40,6 +40,13 @@ const ProjectDetail = () => {
           <img src={project.image} alt={project.title} className={`project-detail-image ${project.isMobile ? 'mobile-image' : ''}`} />
         </div>
         <div className="project-detail-info">
+          {project.labels && project.labels.length > 0 && (
+            <div className="project-labels">
+              {project.labels.map((label, i) => (
+                <span key={i} className="project-label-badge">{label}</span>
+              ))}
+            </div>
+          )}
           <h1 className="project-detail-title">{project.title}</h1>
           <div className="project-tech-stack">
             {project.tech.map((t, i) => (

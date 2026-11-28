@@ -2,6 +2,7 @@ export const projectsData = [
   {
     id: 'planprep',
     title: 'PlanPrep',
+    labels: ['Final Year Project (FYP)'],
     description: 'Personalized meal planning mobile application with real-time sync.',
     longDescription: 'PlanPrep is a mobile app designed to take the guesswork out of meal prep. It syncs user preferences with a cloud database to generate weekly meal plans, complete with automated grocery lists and step-by-step recipes.',
     features: [
@@ -20,6 +21,7 @@ export const projectsData = [
   {
     id: 'esports-club',
     title: 'E-Sports Club Management',
+    labels: ['Academic', 'Group Project'],
     description: 'A web-based club management system with admin dashboard and CRUD features.',
     longDescription: 'A robust web application designed to manage an E-Sports club. It handles user registration, member subscriptions, merchandise sales, and features a comprehensive administrative dashboard for overseeing operations.',
     features: [
@@ -35,20 +37,22 @@ export const projectsData = [
     codeUrl: 'https://github.com/shenzzuu/Esports-Club-Management-System'
   },
   {
-    id: 'restaurant-finder',
-    title: 'Local Restaurant Finder',
-    description: 'Discover nearby restaurants dynamically based on location and real-time weather conditions.',
-    longDescription: 'A web-based application designed to help users discover nearby restaurants dynamically. It demonstrates API integration, dynamic content rendering, and full-stack web development using PHP and JavaScript, integrating Google Maps and Open-Meteo APIs.',
+    id: 'kuyra-donation-system',
+    title: 'Kuyra Donation Management',
+    labels: ['Personal Project'],
+    description: 'Real-time stream donation intake, fair player queue orchestration, OBS overlays, and OCR match tracking.',
+    longDescription: 'Kuyra is an end-to-end real-time operations desk for live gaming streamers running Mabar (play-with-viewers) sessions and Comment Album requests. It replaces manual spreadsheets with automated SociaBuzz webhook intake, multi-currency FX conversion, an append-only credit ledger, customizable OBS overlays, and persistent browser OCR match tracking.',
     features: [
-      'Search and discover nearby restaurants using location data.',
-      'Integration with Google Maps Scraper and Open-Meteo APIs.',
-      'Dynamic content rendering with a responsive web interface.'
+      'Automated SociaBuzz webhook intake with idempotency protection and 14-currency FX conversion.',
+      'Fair Mabar queue orchestration backed by an append-only credit ledger and Comment Album fulfillment.',
+      'Customizable transparent OBS Studio overlays with optional profanity and scam message filtering.',
+      'Cross-page browser OCR (Tesseract.js) for live match result and donation alert detection.'
     ],
-    tech: ['PHP', 'JavaScript', 'HTML/CSS'],
+    tech: ['React', 'TypeScript', 'FastAPI', 'PostgreSQL'],
     type: 'featured',
-    image: '/restaurant-main.png',
-    screenshots: ['/restaurant-ss1.png', '/restaurant-ss2.png', '/restaurant-ss3.png'],
-    liveUrl: 'https://local-restaurant-finder-rgw2.onrender.com/',
-    codeUrl: 'https://github.com/shenzzuu/local-restaurant-finder'
+    image: '/kuyra-main.png',
+    screenshots: ['/kuyra-ss1.png', '/kuyra-ss2.png', '/kuyra-ss3.png'],
+    liveUrl: 'https://kuyra.onrender.com/',
+    codeUrl: 'https://github.com/shenzzuu/donation-management-system'
   }
 ];

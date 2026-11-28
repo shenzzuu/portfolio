@@ -1,13 +1,13 @@
 import React, { useRef, useState } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { ExternalLink, Folder, Utensils, Smartphone, Gamepad2 } from 'lucide-react';
+import { ExternalLink, Folder, HeartHandshake, Smartphone, Gamepad2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { projectsData } from '../data/projects';
 import './Projects.css';
 
 const getProjectIcon = (id, size) => {
   switch (id) {
-    case 'restaurant-finder': return <Utensils className="icon-accent" size={size} />;
+    case 'kuyra-donation-system': return <HeartHandshake className="icon-accent" size={size} />;
     case 'planprep': return <Smartphone className="icon-accent" size={size} />;
     case 'esports-club': return <Gamepad2 className="icon-accent" size={size} />;
     default: return <Folder className="icon-accent" size={size} />;
@@ -95,6 +95,13 @@ const Projects = () => {
               <img src={project.image} alt={project.title} className={`project-image ${project.isMobile ? 'mobile-thumbnail' : ''}`} />
             </div>
             <div className="project-content">
+              {project.labels && project.labels.length > 0 && (
+                <div className="project-labels">
+                  {project.labels.map((label, i) => (
+                    <span key={i} className="project-label-badge">{label}</span>
+                  ))}
+                </div>
+              )}
               <div className="project-header">
                 {getProjectIcon(project.id, 28)}
                 <h3 className="project-title-link" style={{ margin: 0, lineHeight: 1.2 }}>
@@ -136,6 +143,13 @@ const Projects = () => {
               }}
               whileHover={{ y: -5 }}
             >
+              {project.labels && project.labels.length > 0 && (
+                <div className="project-labels">
+                  {project.labels.map((label, i) => (
+                    <span key={i} className="project-label-badge">{label}</span>
+                  ))}
+                </div>
+              )}
               <div className="project-header">
                 {getProjectIcon(project.id, 24)}
                 <h4 className="project-title-link" style={{ margin: 0, lineHeight: 1.2 }}>
@@ -161,7 +175,7 @@ const Projects = () => {
 
       <div style={{ display: 'flex', justifyContent: 'center', marginTop: '3rem' }}>
         <a href="https://github.com/shenzzuu" target="_blank" rel="noreferrer" className="btn btn-fintech-primary" style={{ display: 'inline-flex', alignItems: 'center' }}>
-          <GithubIcon size={20} style={{ marginRight: '8px' }}/> View More on GitHub
+          <GithubIcon size={20} style={{ marginRight: '8px' }} /> View More on GitHub
         </a>
       </div>
     </section>
